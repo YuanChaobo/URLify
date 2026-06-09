@@ -1,5 +1,7 @@
 # URLify 设计文档
 
+### npm地址： https://www.npmjs.com/package/urlify-utils?activeTab=code
+
 ## Date
 
 2025-06-05
